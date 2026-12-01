@@ -7,7 +7,7 @@ function get_derniers_articles() {
             'titre' => 'Comment structurer ses composants UI avec Atomic Design ?',
             'contenu' => 'Découvrez les concepts fondamentaux pour concevoir des composants modulaires.',
             'image' => 'article-example.png',
-            'date_creation' => '2026-02-18',
+            'date_creation' => '2026-02-14',
             'categorie_libelle' => 'Développement',
             'categorie_couleur' => 'MAUVE'
         ],
