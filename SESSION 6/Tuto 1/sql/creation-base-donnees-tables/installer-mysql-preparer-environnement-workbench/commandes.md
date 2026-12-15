@@ -9,6 +9,6 @@
 - **Mot de passe configuré :** Configuré lors de l'installation
 - **Client d'administration :** MySQL Workbench
 
-## 2. Requête de diagnostic exécutée
+## 2. Requête de diagnostic exécuté
 ```sql
 SELECT VERSION();
